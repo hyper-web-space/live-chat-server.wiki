@@ -149,6 +149,23 @@ POST `/users/logout`
 ## 응답
 204 No Content 응답 코드 반환
 
+# 토큰 재생성
+POST `/users/refresh`
+## Body
+|이름|데이터 타입|설명|
+|--|--|--|
+|refreshToken|string| refresh 토큰|
+## 응답
+200 Ok 응답 코드 반환
+
+```json
+{
+  'accessToken': 'string',
+  'refreshToken': 'string'
+}
+```
+
+
 ---
 
 추가 기능 고민
