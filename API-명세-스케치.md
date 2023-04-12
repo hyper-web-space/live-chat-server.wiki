@@ -135,6 +135,8 @@ POST `/users/signin`
 |password|string|비밀번호|
 
 ## 응답
+200 Ok 응답 코드 반환
+
 ```json
 {
   'accessToken': 'string',
